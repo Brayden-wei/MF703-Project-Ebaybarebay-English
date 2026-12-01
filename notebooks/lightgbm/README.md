@@ -1,6 +1,6 @@
 # LightGBM for 15-minute Bitcoin returns
 
-Model owner: Leping Tang. The GitHub username is pending confirmation.
+Model owner: Leping Tang.
 
 ## Research questions
 
