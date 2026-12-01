@@ -1,6 +1,6 @@
 # LightGBM for 15-minute Bitcoin returns
 
-Model owner: Leping Tang.
+ Leping Tang.
 
 ## Research questions
 
